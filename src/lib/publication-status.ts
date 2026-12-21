@@ -1,5 +1,5 @@
-export const publicationScheduleHours=2;
-export const publicationScheduleDescription=`自动发布计划每 ${publicationScheduleHours} 小时检查一次，GitHub 执行可能延迟。`;
+const publicationScheduleHours=7*24;
+export const publicationScheduleDescription=`每周一北京时间 08:17 自动检查发布队列，GitHub 执行可能延迟。`;
 
 export interface ArticlePublication {
  post_id:string;slug:string;state:string;action:'publish'|'withdraw';release_id:string|null;
